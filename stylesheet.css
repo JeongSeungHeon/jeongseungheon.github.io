@@ -20,9 +20,7 @@ p { margin: 0 0 12px; }
 /* Profile */
 .profile { display: grid; grid-template-columns: 1fr 240px; gap: 40px; align-items: center; }
 .profile .links { text-align: center; margin: 0; }
-.photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
-
-.no-photo { grid-template-columns: 1fr; }
+.photo { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 1px solid #ddd; }
 
 /* News */
 .news { margin: 0; padding: 0; list-style: none; }
