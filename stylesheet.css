@@ -28,7 +28,7 @@ p { margin: 0 0 12px; }
 .news time { color: #666; }
 
 /* Publications */
-.paper { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: center; padding: 16px; margin: 0 -16px; }
+.paper { display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; padding: 16px; margin: 0 -16px; }
 .paper p { margin: 0; }
 .paper p:last-child { margin-top: 10px; }
 .highlight, .mark { background: #ffffd0; }
@@ -49,5 +49,5 @@ footer { margin-top: 48px; text-align: right; font-size: 13px; color: #666; }
   .profile { grid-template-columns: 1fr; gap: 24px; }
   .photo { order: -1; width: 200px; margin: 0 auto; }
   .paper { grid-template-columns: 1fr; gap: 12px; }
-  .thumb { max-width: 240px; }
+  .thumb { max-width: 320px; }
 }
