@@ -40,7 +40,8 @@ p { margin: 0 0 12px; }
 .paper:hover .hover { opacity: 1; }
 
 /* Education */
-.entry { padding: 8px 0; }
+.entry { display: grid; grid-template-columns: 72px 1fr; gap: 20px; align-items: center; padding: 10px 0; }
+.entry img { display: block; width: 72px; height: 72px; object-fit: contain; }
 .entry p { margin: 0; }
 .date, .note { color: #666; }
 .note { margin-top: 8px; font-size: 13px; }
