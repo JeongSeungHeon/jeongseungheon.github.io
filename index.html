@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seungheon Jeong</title>
+  <meta name="author" content="Seungheon Jeong">
+  <meta name="description" content="Personal website of Seungheon Jeong">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+<main>
+
+  <!-- ========== PROFILE ==========
+       When the photo is ready: save it as images/profile.jpg, uncomment the
+       <img class="photo"> line, and change class "profile no-photo" to "profile". -->
+  <header class="profile no-photo">
+    <div class="bio">
+      <h1>Seungheon Jeong</h1>
+      <p>I am a Master's student in the 3D Vision &amp; Robotics Lab at <a href="https://www.unist.ac.kr/">UNIST</a>, advised by Prof. <a href="https://aigs.unist.ac.kr/?p=21867">Kyungdon Joo</a>. My recent work is on human-to-robot handover.</p>
+      <p>I received my B.S. from Hanyang University, with a double major in Earth Resources and Environmental Engineering and Electronic Engineering.</p>
+      <p class="links">
+        <a href="mailto:sypsss@unist.ac.kr">Email</a> /
+        <!-- <a href="data/cv.pdf">CV</a> / -->
+        <a href="https://scholar.google.com/citations?user=geS0M_QAAAAJ">Scholar</a> /
+        <a href="https://www.linkedin.com/in/seungheon-jeong-997b03316">LinkedIn</a> /
+        <a href="https://github.com/JeongSeungHeon">GitHub</a>
+      </p>
+    </div>
+    <!-- <img class="photo" src="images/profile.jpg" alt="Portrait of Seungheon Jeong"> -->
+  </header>
+
+  <!-- ========== NEWS (newest first) ==========
+       Uncomment this section when there is news to post.
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>[YYYY.MM]</time><span>[News item]</span></li>
+    </ul>
+  </section>
+  -->
+
+  <!-- ========== PUBLICATIONS (newest first) ==========
+       Copy one <article> block per paper. The thumbnail can be an <img> or a <video>.
+       Add class "highlight" to an <article> for a yellow background. -->
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <article class="paper">
+      <div class="thumb">
+        <video src="images/mate.mp4" poster="images/mate.jpg" muted autoplay loop playsinline aria-label="A robot arm takes a cup from a person's hand"></video>
+      </div>
+      <div>
+        <h3><a href="https://vision3d-lab.github.io/mate/">MATE: Mask-Guided Adaptive Object Template Estimation and Tactile-Confirmed Execution for Human-to-Robot Handover</a></h3>
+        <p class="authors"><strong>Seungheon Jeong</strong>*, <a href="https://sebinyday.github.io/">Sebin Lee</a>*, Minji Kim, <a href="https://joonsu0109gh.github.io/">Junsu Kim</a>, Kyungdon Joo</p>
+        <p><em>Workshop paper</em> <!-- TODO: workshop name, year --></p>
+        <p class="links"><a href="https://vision3d-lab.github.io/mate/">project page</a></p>
+        <p>A robot takes objects from a person's hand by fitting a 3D template to two RGB-D views, then uses touch to confirm the grasp and the release.</p>
+      </div>
+    </article>
+    <p class="note">* Equal contribution</p>
+  </section>
+
+  <!-- ========== EDUCATION (newest first) ========== -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry">
+      <h3>UNIST</h3>
+      <p>M.S. student, Graduate School of Artificial Intelligence, advised by Prof. Kyungdon Joo</p>
+      <p class="date">2025 – Present</p>
+    </div>
+    <div class="entry">
+      <h3>Hanyang University</h3>
+      <p>B.S., double major in Earth Resources and Environmental Engineering and Electronic Engineering</p>
+      <p class="date">2018 – 2025</p>
+    </div>
+  </section>
+
+  <footer>
+    Design inspired by <a href="https://jonbarron.info/">Jon Barron's website</a>.
+  </footer>
+
+</main>
+</body>
+</html>
